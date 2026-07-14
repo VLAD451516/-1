@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "dgSpecHash": "xGqwnC3Ha9c=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\vladp\\OneDrive\\Desktop\\проект\\src\\NeighborBorrow.Application\\NeighborBorrow.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\vladp\\.nuget\\packages\\automapper\\13.0.1\\automapper.13.0.1.nupkg.sha512",
+    "C:\\Users\\vladp\\.nuget\\packages\\bcrypt.net-next\\4.0.3\\bcrypt.net-next.4.0.3.nupkg.sha512",
+    "C:\\Users\\vladp\\.nuget\\packages\\fluentvalidation\\11.11.0\\fluentvalidation.11.11.0.nupkg.sha512",
+    "C:\\Users\\vladp\\.nuget\\packages\\fluentvalidation.dependencyinjectionextensions\\11.11.0\\fluentvalidation.dependencyinjectionextensions.11.11.0.nupkg.sha512",
+    "C:\\Users\\vladp\\.nuget\\packages\\mediatr\\12.4.1\\mediatr.12.4.1.nupkg.sha512",
+    "C:\\Users\\vladp\\.nuget\\packages\\mediatr.contracts\\2.0.1\\mediatr.contracts.2.0.1.nupkg.sha512",
+    "C:\\Users\\vladp\\.nuget\\packages\\microsoft.entityframeworkcore\\10.0.0-preview.7.25380.108\\microsoft.entityframeworkcore.10.0.0-preview.7.25380.108.nupkg.sha512",
+    "C:\\Users\\vladp\\.nuget\\packages\\microsoft.entityframeworkcore.abstractions\\10.0.0-preview.7.25380.108\\microsoft.entityframeworkcore.abstractions.10.0.0-preview.7.25380.108.nupkg.sha512",
+    "C:\\Users\\vladp\\.nuget\\packages\\microsoft.extensions.caching.abstractions\\10.0.0-preview.7.25380.108\\microsoft.extensions.caching.abstractions.10.0.0-preview.7.25380.108.nupkg.sha512",
+    "C:\\Users\\vladp\\.nuget\\packages\\microsoft.extensions.caching.memory\\10.0.0-preview.7.25380.108\\microsoft.extensions.caching.memory.10.0.0-preview.7.25380.108.nupkg.sha512",
+    "C:\\Users\\vladp\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\10.0.0-preview.7.25380.108\\microsoft.extensions.dependencyinjection.10.0.0-preview.7.25380.108.nupkg.sha512",
+    "C:\\Users\\vladp\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.0-preview.7.25380.108\\microsoft.extensions.dependencyinjection.abstractions.10.0.0-preview.7.25380.108.nupkg.sha512",
+    "C:\\Users\\vladp\\.nuget\\packages\\microsoft.extensions.logging\\10.0.0-preview.7.25380.108\\microsoft.extensions.logging.10.0.0-preview.7.25380.108.nupkg.sha512",
+    "C:\\Users\\vladp\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\10.0.0-preview.7.25380.108\\microsoft.extensions.logging.abstractions.10.0.0-preview.7.25380.108.nupkg.sha512",
+    "C:\\Users\\vladp\\.nuget\\packages\\microsoft.extensions.options\\10.0.0-preview.7.25380.108\\microsoft.extensions.options.10.0.0-preview.7.25380.108.nupkg.sha512",
+    "C:\\Users\\vladp\\.nuget\\packages\\microsoft.extensions.primitives\\10.0.0-preview.7.25380.108\\microsoft.extensions.primitives.10.0.0-preview.7.25380.108.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "У пакета \"AutoMapper\" 13.0.1 есть известная уязвимость https://github.com/advisories/GHSA-rvv3-g6hj-g44x (уровень серьезности: высокий уровень)",
+      "projectPath": "C:\\Users\\vladp\\OneDrive\\Desktop\\проект\\src\\NeighborBorrow.Application\\NeighborBorrow.Application.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\vladp\\OneDrive\\Desktop\\проект\\src\\NeighborBorrow.Application\\NeighborBorrow.Application.csproj",
+      "libraryId": "AutoMapper",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
+}

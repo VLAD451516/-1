@@ -1,0 +1,11 @@
+C:\Users\vladp\OneDrive\Desktop\проект\src\NeighborBorrow.Domain\bin\Debug\net10.0\NeighborBorrow.Domain.deps.json
+C:\Users\vladp\OneDrive\Desktop\проект\src\NeighborBorrow.Domain\bin\Debug\net10.0\NeighborBorrow.Domain.dll
+C:\Users\vladp\OneDrive\Desktop\проект\src\NeighborBorrow.Domain\bin\Debug\net10.0\NeighborBorrow.Domain.pdb
+C:\Users\vladp\OneDrive\Desktop\проект\src\NeighborBorrow.Domain\obj\Debug\net10.0\NeighborBorrow.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vladp\OneDrive\Desktop\проект\src\NeighborBorrow.Domain\obj\Debug\net10.0\NeighborBorrow.Domain.AssemblyInfoInputs.cache
+C:\Users\vladp\OneDrive\Desktop\проект\src\NeighborBorrow.Domain\obj\Debug\net10.0\NeighborBorrow.Domain.AssemblyInfo.cs
+C:\Users\vladp\OneDrive\Desktop\проект\src\NeighborBorrow.Domain\obj\Debug\net10.0\NeighborBorrow.Domain.csproj.CoreCompileInputs.cache
+C:\Users\vladp\OneDrive\Desktop\проект\src\NeighborBorrow.Domain\obj\Debug\net10.0\NeighborBorrow.Domain.dll
+C:\Users\vladp\OneDrive\Desktop\проект\src\NeighborBorrow.Domain\obj\Debug\net10.0\refint\NeighborBorrow.Domain.dll
+C:\Users\vladp\OneDrive\Desktop\проект\src\NeighborBorrow.Domain\obj\Debug\net10.0\NeighborBorrow.Domain.pdb
+C:\Users\vladp\OneDrive\Desktop\проект\src\NeighborBorrow.Domain\obj\Debug\net10.0\ref\NeighborBorrow.Domain.dll

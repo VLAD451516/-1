@@ -1,0 +1,11 @@
+name: neighbor-borrow
+services:
+  db:
+    image: postgres:16
+    restart: always
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: your_password
+      POSTGRES_DB: neighbor_borrow
+    ports:
+      - '5432:5432'

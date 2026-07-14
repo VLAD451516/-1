@@ -1,0 +1,6 @@
+@NeighborBorrow.Api_HostAddress = http://localhost:5277
+
+GET {{NeighborBorrow.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

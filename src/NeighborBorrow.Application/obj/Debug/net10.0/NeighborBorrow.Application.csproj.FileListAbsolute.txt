@@ -1,0 +1,15 @@
+C:\Users\vladp\OneDrive\Desktop\проект\src\NeighborBorrow.Application\bin\Debug\net10.0\NeighborBorrow.Application.deps.json
+C:\Users\vladp\OneDrive\Desktop\проект\src\NeighborBorrow.Application\bin\Debug\net10.0\NeighborBorrow.Application.dll
+C:\Users\vladp\OneDrive\Desktop\проект\src\NeighborBorrow.Application\bin\Debug\net10.0\NeighborBorrow.Application.pdb
+C:\Users\vladp\OneDrive\Desktop\проект\src\NeighborBorrow.Application\bin\Debug\net10.0\NeighborBorrow.Domain.dll
+C:\Users\vladp\OneDrive\Desktop\проект\src\NeighborBorrow.Application\bin\Debug\net10.0\NeighborBorrow.Domain.pdb
+C:\Users\vladp\OneDrive\Desktop\проект\src\NeighborBorrow.Application\obj\Debug\net10.0\NeighborBorrow.Application.csproj.AssemblyReference.cache
+C:\Users\vladp\OneDrive\Desktop\проект\src\NeighborBorrow.Application\obj\Debug\net10.0\NeighborBorrow.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vladp\OneDrive\Desktop\проект\src\NeighborBorrow.Application\obj\Debug\net10.0\NeighborBorrow.Application.AssemblyInfoInputs.cache
+C:\Users\vladp\OneDrive\Desktop\проект\src\NeighborBorrow.Application\obj\Debug\net10.0\NeighborBorrow.Application.AssemblyInfo.cs
+C:\Users\vladp\OneDrive\Desktop\проект\src\NeighborBorrow.Application\obj\Debug\net10.0\NeighborBorrow.Application.csproj.CoreCompileInputs.cache
+C:\Users\vladp\OneDrive\Desktop\проект\src\NeighborBorrow.Application\obj\Debug\net10.0\Neighbor.08EFEB6F.Up2Date
+C:\Users\vladp\OneDrive\Desktop\проект\src\NeighborBorrow.Application\obj\Debug\net10.0\NeighborBorrow.Application.dll
+C:\Users\vladp\OneDrive\Desktop\проект\src\NeighborBorrow.Application\obj\Debug\net10.0\refint\NeighborBorrow.Application.dll
+C:\Users\vladp\OneDrive\Desktop\проект\src\NeighborBorrow.Application\obj\Debug\net10.0\NeighborBorrow.Application.pdb
+C:\Users\vladp\OneDrive\Desktop\проект\src\NeighborBorrow.Application\obj\Debug\net10.0\ref\NeighborBorrow.Application.dll

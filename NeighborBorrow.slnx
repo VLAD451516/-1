@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/NeighborBorrow.Api/NeighborBorrow.Api.csproj" />
+    <Project Path="src/NeighborBorrow.Application/NeighborBorrow.Application.csproj" />
+    <Project Path="src/NeighborBorrow.Domain/NeighborBorrow.Domain.csproj" />
+    <Project Path="src/NeighborBorrow.Infrastructure/NeighborBorrow.Infrastructure.csproj" />
+  </Folder>
+</Solution>
